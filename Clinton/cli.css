@@ -1,0 +1,79 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    height: 30px;
+    border: 5rem solid brown;
+    padding: 1rem auto;
+    align-items: center;
+    margin: 5rem auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.pluto{
+    font-size: 15px;
+    border-radius: 50%;
+    justify-content: center;
+    width:40px;
+    height: 40px;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    padding: 5rem auto;
+    font-weight: bold;
+    cursor: pointer;
+}
+button{
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.container2{
+    width: 90%;
+    height: 20px;
+    border:5rem solid blue;
+    margin: 5rem auto;
+    align-items: center;
+    padding: 1rem auto;
+    display: flex;
+}
+.nav2{
+    display: flex;
+    list-style: none;
+    padding-right: 7px;
+    align-items: center;
+    order: 1;
+    color: aliceblue;
+    text-decoration: underline;
+}
+li{
+    padding-left: 7px;
+    cursor: pointer;
+    list-style: none;
+    order: 2;
+
+}
+.pluto2{
+    font-size: 15px;
+    border-radius: 50%;
+    justify-content: space-between;
+    width:40px;
+    height: 40px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    padding: 5rem auto;
+    font-weight: bold;
+    cursor: pointer;
+    order: 3;
+    margin: 10rem auto;
+    
+}
+button{
+    order: 2;
+    margin-left: 2rem;
+}
